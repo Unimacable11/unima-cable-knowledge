@@ -188,6 +188,7 @@ Browse cable designations and current product documentation. The catalog does no
 - [SiFCuSi](<https://unima-cable.com/property/sifcusi/>)
 - [SiHF/GL/P](<https://unima-cable.com/property/sihf-gl-p/>)
 - [SiHF](<https://unima-cable.com/property/sihf/>)
+- [Speaker Cable](<https://unima-cable.com/property/speaker-cable/>)
 - [TACSR](<https://unima-cable.com/property/tacsr/>)
 - [TK 53U-50](<https://unima-cable.com/property/tk-53u-50/>)
 - [TML](<https://unima-cable.com/property/tml/>)
