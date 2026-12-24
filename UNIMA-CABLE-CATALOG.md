@@ -210,3 +210,4 @@ Browse cable designations and current product documentation. The catalog does no
 - [YSLY](<https://unima-cable.com/property/ysly-jz-ysly-jb-ysly-oz-ysly-ob/>)
 - [YSLYCY](<https://unima-cable.com/property/yslycy/>)
 - [YSLYQY](<https://unima-cable.com/property/yslyqy/>)
+- [YYSch](<https://unima-cable.com/property/yysch/>)
